@@ -24,8 +24,8 @@ This project implements an ultrasonic anemometer using the MSP430FR6043 microcon
 
 ## Technical Specifications
 
-- Wind speed range: 0-25 m/s (estimated)
-- Wind direction accuracy: ±5° (estimated)
+- Wind speed range: 0-60 m/s (estimated)
+- Wind direction accuracy: ±1° (estimated)
 - Sample rate: Configurable (default ~10Hz)
 - Operating temperature: -20°C to +70°C (limited by transducer specifications)
 - Measurement principle: Ultrasonic time-of-flight differential
