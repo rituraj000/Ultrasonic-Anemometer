@@ -1,0 +1,107 @@
+[
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/USS_Config/USS_userConfig.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/main.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/system_pre_init.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL/USS_Lib_HAL.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/common/benchmarkussswLib.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/common/ussSwLibCommonHSPLL.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/common/ussSwLibCommonInterrupts.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/common/ussSwLibCommonSAPH.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/common/ussSwLibCommonSDHS.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/common/ussSwLibCommonTimer.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/common/ussSwLibCommonUSS.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/ussSwLibAlgorithm.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/ussSwLibAppDebug.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/ussSwLibCalibration.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/ussSwLibConfiguration.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/ussSwLibISR.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/ussSwLibMeasurement.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/ussSwLibTemperature.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/ussSwLibVFRCalib.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/ussSwLibVFRCalibFlow.c"
+   },
+   {
+      "directory" : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/MULTI_TONE",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL\" -I\"C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source\" -I\"C:/ti/msp430ware_3_80_14_01/usslib/include\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR6043__ -D_MPU_ENABLE -D__EVM430_ID__=0x43 -D__EVM430_VER__=0x20 -D__AFE_EXT_3v3__ -DUSS_PULSE_MODE=2 -xc",
+      "file"      : "C:/Users/rajpa/Desktop/FR6043_USSSWLib_template_test/FR6043_USSSWLib_template_test/ussSWLib/source/ussSwLibVFRCalibFlowTemperature.c"
+   }
+]

@@ -1,0 +1,111 @@
+# FIXED
+
+ussSWLib/source/ussSwLibAlgorithm.obj: ../ussSWLib/source/ussSwLibAlgorithm.c
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/msp430ware_3_80_14_01/usslib/include/ussSwLib.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/ccs_base/msp430/include/msp430.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/ccs_base/msp430/include/msp430fr6043.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/ccs_base/msp430/include/in430.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/intrinsics.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/intrinsics_legacy_undefs.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/ccs_base/msp430/include/legacy.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/stdint.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/_ti_config.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/linkage.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/_stdint40.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/sys/stdint.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/sys/cdefs.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/sys/_types.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/machine/_types.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/machine/_stdint.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/sys/_stdint.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/stdbool.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/msp430ware_3_80_14_01/usslib/include/QmathLib.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/limits.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/stdlib.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/msp430ware_3_80_14_01/usslib/include/IQmathLib.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/stdlib.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/USS_Config/USS_userConfig.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL/USS_Lib_HAL.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/ussSWLib/source/ussSwLibCalibration.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/math.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/_defs.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/machine/_limits.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/ussSWLib/source/common/ussSwLibCommonInterrupts.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/ussSWLib/source/common/USSGenericRegDef.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/ussSWLib/source/common/ussSwLibCommonSDHS.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/ussSWLib/source/common/ussSwLibCommonUSS.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/ussSWLib/source/common/ussSwLibCommonHSPLL.h
+ussSWLib/source/ussSwLibAlgorithm.obj: C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/ussSWLib/source/common/ussSwLibCommonTimer.h
+
+../ussSWLib/source/ussSwLibAlgorithm.c:
+
+C:/ti/msp430ware_3_80_14_01/usslib/include/ussSwLib.h:
+
+C:/ti/ccs2020/ccs/ccs_base/msp430/include/msp430.h:
+
+C:/ti/ccs2020/ccs/ccs_base/msp430/include/msp430fr6043.h:
+
+C:/ti/ccs2020/ccs/ccs_base/msp430/include/in430.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/intrinsics.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/intrinsics_legacy_undefs.h:
+
+C:/ti/ccs2020/ccs/ccs_base/msp430/include/legacy.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/stdint.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/_ti_config.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/linkage.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/_stdint40.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/sys/stdint.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/sys/cdefs.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/sys/_types.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/machine/_types.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/machine/_stdint.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/sys/_stdint.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/stdbool.h:
+
+C:/ti/msp430ware_3_80_14_01/usslib/include/QmathLib.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/limits.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/stdlib.h:
+
+C:/ti/msp430ware_3_80_14_01/usslib/include/IQmathLib.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/stdlib.h:
+
+C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/USS_Config/USS_userConfig.h:
+
+C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/ussSWLib/USS_HAL/USS_Lib_HAL.h:
+
+C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/ussSWLib/source/ussSwLibCalibration.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/math.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/_defs.h:
+
+C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include/machine/_limits.h:
+
+C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/ussSWLib/source/common/ussSwLibCommonInterrupts.h:
+
+C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/ussSWLib/source/common/USSGenericRegDef.h:
+
+C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/ussSWLib/source/common/ussSwLibCommonSDHS.h:
+
+C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/ussSWLib/source/common/ussSwLibCommonUSS.h:
+
+C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/ussSWLib/source/common/ussSwLibCommonHSPLL.h:
+
+C:/Users/HP/Downloads/FR6043_USSSWLib_template_example-3/FR6043_USSSWLib_template_test/ussSWLib/source/common/ussSwLibCommonTimer.h:
+
