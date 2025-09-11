@@ -95,7 +95,15 @@ float AvgWindSpeed; // Final averaged wind speed
 // Wind direction variables
 float WindDirectionDegrees = 0;
 float WindMagnitude = 0;
+float WindDirectionNS = 0;
+float WindDirectionEW = 0;
 bool BothMeasurementsReady = false;
+
+float l;
+float dta;
+float sqdta;
+float sqroot;
+float x;
 
 // ============================================================================
 // Main Program
@@ -103,7 +111,6 @@ bool BothMeasurementsReady = false;
 
 int main(void)
 {
-
   WDTCTL = WDTPW | WDTHOLD; // Stop watchdog timer
 
   // (Initialization of USS algorithms and PLL verification omitted for
@@ -149,7 +156,7 @@ int main(void)
       (USS_Alg_AbsToF_Calculation_Option_hilbertWide ==
        gUssSWConfig.algorithmsConfig->absToFOption))
   {
-#if defined(__MSP430_HAS_SAPH_A__)
+#if defined(_MSP430_HAS_SAPH_A_)
     if (USS_measurement_pulse_generation_mode_multi_tone ==
         gUssSWConfig.measurementConfig->pulseConfig->pulseGenMode)
     {
@@ -291,7 +298,8 @@ int main(void)
 
     if (BothMeasurementsReady)
     {
-      WindDirectionDegrees = calculate_wind_direction(WindSpeedNS, WindSpeedEW);
+      WindDirectionDegrees =
+          calculate_wind_direction(WindDirectionNS, WindDirectionEW);
       WindMagnitude = calculate_wind_magnitude(WindSpeedNS, WindSpeedEW);
       BothMeasurementsReady = false; // Reset flag
     }
@@ -309,27 +317,29 @@ int main(void)
       // Direction-based correction factor (~1%)
       if (WindDirectionDegrees >= 22.5 && WindDirectionDegrees < 67.5)
       {
-        AvgWindSpeed = AvgWindSpeed - AvgWindSpeed * 0.16;
+        AvgWindSpeed = AvgWindSpeed - AvgWindSpeed * 0.085;
       }
       else if (WindDirectionDegrees >= 112.5 &&
                WindDirectionDegrees < 157.5)
       {
-        AvgWindSpeed = AvgWindSpeed - AvgWindSpeed * 0.16;
+        AvgWindSpeed = AvgWindSpeed - AvgWindSpeed * 0.085;
       }
       else if (WindDirectionDegrees >= 202.5 &&
                WindDirectionDegrees < 247.5)
       {
-        AvgWindSpeed = AvgWindSpeed - AvgWindSpeed * 0.16;
+        AvgWindSpeed = AvgWindSpeed - AvgWindSpeed * 0.085;
       }
       else if (WindDirectionDegrees >= 292.5 &&
                WindDirectionDegrees < 337.5)
       {
-        AvgWindSpeed = AvgWindSpeed - AvgWindSpeed * 0.16;
+        AvgWindSpeed = AvgWindSpeed - AvgWindSpeed * 0.085;
       }
       // Send result via UART
       send_avg_wind_data();
+
       FinalWS = 0;
       SpikeCount = 0;
+      
     }
     // Wait for timer to elapse
     USS_waitForAppTimerElapse(&gUssSWConfig,
@@ -374,21 +384,21 @@ uint8_t nibble_to_hex(uint8_t Nibble)
   return (Ret);
 }
 
-void set_bit(void) { PJDIR |= BIT1; }
+void set_bit(void) { P2DIR |= BIT6; }
 
 // Switch to NS transducer pair
 
 void switch_to_ns_sensors(void)
 {
-  // Set both pins low for NS measurement
-  PJOUT |= BIT1;
+  // Set P2.6 high for NS measurement
+  P2OUT |= BIT6;
   __delay_cycles(16000); // 1ms at 16MHz, only here for switching
 }
 // Switch to EW transducer pair
 void switch_to_ew_sensors(void)
 {
-  // Set both pins high for EW measurement
-  PJOUT &= ~(BIT1);
+  // Set P2.6 low for EW measurement
+  P2OUT &= ~(BIT6);
   __delay_cycles(16000); // 1ms at 16MHz, only here for switching
 }
 
@@ -399,8 +409,25 @@ float get_wind_ew(uint8_t Delimiter, float *Data)
       0.1f;                    // Distance between transducers in meters (10 cm)
   float SpeedOfSound = 343.0f; // Speed of sound in m/s (approx. at 20°C)
   // Calculate wind speed: v_w = (c^2 * Delta_t) / (2 * d)
-  WindSpeedEW = (SpeedOfSound * SpeedOfSound * (*Data)) /
-                (2.0f * TransducerDistance) * 1.70;
+
+  if (SpeedOfSound * (*Data) < 0.005)
+  {
+    WindSpeedEW = ((SpeedOfSound * SpeedOfSound * (*Data)) / (2 * TransducerDistance)) * 1.65;
+  }
+  else
+  {
+    uart_tx_byte('T');
+    uart_tx_byte('R');
+    uart_tx_byte('U');
+    uart_tx_byte('E');
+
+    dta = TransducerDistance / (*Data);
+    sqdta = dta * dta;
+    WindSpeedEW = (sqrtf((SpeedOfSound * SpeedOfSound) + sqdta) - (TransducerDistance / (*Data))) * 1.65;
+  }
+
+  WindDirectionEW =
+      (SpeedOfSound * SpeedOfSound * (*Data)) / (2 * TransducerDistance);
 
   if ((WindSpeedEW - WindSpeedEWOld >= 2 ||
        WindSpeedEW - WindSpeedEWOld <= -2) &&
@@ -423,11 +450,26 @@ float get_wind_ns(uint8_t Delimiter, float *Data)
 {
   float TransducerDistance =
       0.1f;                    // Distance between transducers in meters (6 cm)
-  float SpeedOfSound = 343.0f; // Speed of sound in m/s (approx. at 20°C)
+  float SpeedOfSound = 343.0f; // Speed of sound in m/s (approx. at 20°C
 
-  // Calculate wind speed: v_w = (c^2 * Delta_t) / (2 * d)
-  WindSpeedNS = (SpeedOfSound * SpeedOfSound * (*Data)) /
-                (2.0f * TransducerDistance) * 1.70;
+  if (SpeedOfSound * (*Data) < 0.005)
+  {
+    WindSpeedNS = ((SpeedOfSound * SpeedOfSound * (*Data)) / (2 * TransducerDistance)) * 1.65;
+  }
+  else
+  {
+    uart_tx_byte('T');
+    uart_tx_byte('R');
+    uart_tx_byte('U');
+    uart_tx_byte('E');
+    dta = TransducerDistance / (*Data);
+    sqdta = dta * dta;
+    WindSpeedNS = (sqrtf((SpeedOfSound * SpeedOfSound) + sqdta) - (TransducerDistance / (*Data))) * 1.65;
+  }
+
+  WindDirectionNS =
+      (SpeedOfSound * SpeedOfSound * (*Data)) / (2 * TransducerDistance);
+
   if ((WindSpeedNS - WindSpeedNSOld >= 2 ||
        WindSpeedNS - WindSpeedNSOld <= -2) &&
       CountNS < 4)
@@ -580,7 +622,6 @@ void send_avg_wind_data(void)
   uart_tx_byte('\n');
   uart_tx_byte('\r');
 }
-
 #endif
 
 // ============================================================================
