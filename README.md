@@ -53,6 +53,8 @@ When Velocity of Wind is less then 10m/s then the formula is using to calculate 
 ```math
 WindSpeed = ((SpeedOfSound)² * Δt) / (2 * TransducerDistance)
 ```
+When Velocity of Wind is More then 10m/s then the formula is using to calculate wind speed : 
+
 
 ```math
 WindSpeed = sqrt((SpeedOfSound)²+ (TransducerDistance/Δt)²) - (TransducerDistance/Δt)
