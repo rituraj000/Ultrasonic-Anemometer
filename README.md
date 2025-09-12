@@ -47,30 +47,42 @@ The ultrasonic anemometer operates on the principle that sound waves travel fast
 
 The system alternates between measuring North-South and East-West components, then combines these vectors to determine both wind speed magnitude and direction. The formula used is:
 
-```math
 Formula of calculating wind speed  using ΔTOF :
-
 When Velocity of Wind is less then 10m/s then the formula is using to calculate wind speed : 
+```math
 WindSpeed = ((SpeedOfSound)² * Δt) / (2 * TransducerDistance)
-When Velocity of Wind is Greater then 10m/s then the formula is using to calculate wind speed : 
+```
+
+```math
 WindSpeed = sqrt((SpeedOfSound)²+ (TransducerDistance/Δt)²) - (TransducerDistance/Δt)
+```
+
 Once the components along both axes are calculated, the total wind speed is computed using the Pythagorean theorem as follows:
+```math
 Total Wind Speed= sqrt((NSSpeed)²+(EWSpeed)²)
+```
 
 Formula of calculating wind direction :
 
 After determining the North-South (NSSpeed) and East-West (EWSpeed) wind components, the wind direction is calculated using the following steps:
+```math
 Calculate the Angle:  Angle = arctan(NSSpeed,EWSpeed​)
+```
+
+```math
 Convert to Degrees: Degree = angle × (180/π)
+```
 Adjust to Meteorological Convention: To align with this standard, add 90° to the computed angle to rotate the coordinate system appropriately.
+```math
  Degree = Degree + 90
+ ```
 Normalize to 0–360° Range: If the resulting angle is negative, add 360°.
  If the resulting angle is 360° or more, subtract 360°.
 This ensures that the final wind direction is always within the range of 0° to 360°.
+```math
 If angle < 0, then angle = angle + 360.
-
-
 ```
+
 
 Where:
 
